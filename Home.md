@@ -1,1 +1,0 @@
-![](https://github.com/luocanjie/software/blob/master/02.jpg)
